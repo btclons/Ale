@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portfolio - Ale Serrano</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" href="images/logo.jpg" type="image/jpeg" />
+  <link rel="stylesheet" href="Style.css" />
+</head>
+<body>
+
+  <nav class="nav nav-compact">
+    <a class="logo logo-with-mark" href="index.html">
+      <img src="images/logo.jpg" alt="Ale Serrano Balloons logo" />
+      <span>Ale Serrano</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="btn btn-primary" href="#contact">Book Now</a>
+      <a class="social-link" href="https://www.instagram.com/globosballoonco/" target="_blank" rel="noreferrer" aria-label="Visit our Instagram">
+        <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
+          <path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7Zm11 1.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2ZM12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8Zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z"/>
+        </svg>
+        <span>Instagram</span>
+      </a>
+    </div>
+    <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+    <label class="nav-toggle-label" for="nav-toggle" aria-label="Open menu">
+      <span></span>
+      <span></span>
+    </label>
+    <div class="nav-menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section>
+    <div class="container stack">
+      <div class="stack" style="text-align: center;">
+        <p class="eyebrow">Portfolio</p>
+        <h1>Celebrations brought to life</h1>
+        <p>Swap the images below with your favorite projects. Aim for a mix of close-ups and full room installs.</p>
+      </div>
+      <div class="portfolio-grid">
+        <figure class="portfolio-item reveal">
+          <img src="images/balloon1.jpg" alt="Balloon arch in soft pastels" />
+          <figcaption>Soft pastel arch</figcaption>
+        </figure>
+        <figure class="portfolio-item reveal">
+          <img src="images/balloon2.jpg" alt="Neutral balloon garland with greenery" />
+          <figcaption>Neutral garland + greenery</figcaption>
+        </figure>
+        <figure class="portfolio-item reveal">
+          <img src="images/balloon3.jpg" alt="Bold balloon backdrop for birthday" />
+          <figcaption>Bold birthday backdrop</figcaption>
+        </figure>
+        <figure class="portfolio-item reveal">
+          <img src="images/balloon4.jpg" alt="Corporate balloon branding install" />
+          <figcaption>Corporate branding</figcaption>
+        </figure>
+        <figure class="portfolio-item reveal">
+          <img src="images/balloon5.jpg" alt="Baby shower balloon styling" />
+          <figcaption>Baby shower moment</figcaption>
+        </figure>
+        <figure class="portfolio-item reveal">
+          <img src="images/balloon6.jpg" alt="Graduation balloon setup" />
+          <figcaption>Graduation setup</figcaption>
+        </figure>
+        <figure class="portfolio-item reveal">
+          <img src="images/balloon7.jpg" alt="Outdoor balloon entry" />
+          <figcaption>Outdoor entry</figcaption>
+        </figure>
+        <figure class="portfolio-item reveal">
+          <img src="images/balloon8.jpg" alt="Luxury balloon wall" />
+          <figcaption>Luxury wall</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container stack">
+      <div class="stack" style="text-align: center;">
+        <h2>Book your event</h2>
+        <p>Share your date, location, and inspiration. Ale will follow up with a custom quote.</p>
+      </div>
+      <form action="https://formspree.io/f/your-id" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Email Address" required />
+        <input type="text" name="event" placeholder="Event Type + Date" required />
+        <textarea name="message" rows="5" placeholder="Tell me about your event..."></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    (c) 2026 Ale Serrano Balloons · <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+  </footer>
+
+</body>
+</html>
